@@ -50,4 +50,5 @@
 | created_at  | datetime  | not null                         |
 
 `user_Id` references `user` table
+
 `answer_Id` references `answer` table
