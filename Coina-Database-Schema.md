@@ -36,6 +36,7 @@
 | updated_at  | datetime  | not null                         |
 
 `user_Id` references `user` table
+
 `questions_Id` references `questions` table
 
 ## `comments`
