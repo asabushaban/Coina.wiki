@@ -23,7 +23,7 @@
 | created_at  | datetime  | not null                         |
 | updated_at  | datetime  | not null                         |
 
-*`user_Id` references `user` table
+`user_Id` references `user` table
 
 ## `answer`
 | Column Name | Data type | details                          |
