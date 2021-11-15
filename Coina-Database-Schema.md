@@ -35,8 +35,8 @@
 | created_at  | datetime  | not null                         |
 | updated_at  | datetime  | not null                         |
 
-*`user_Id` references `user` table
-*`questions_Id` references `questions` table
+`user_Id` references `user` table
+`questions_Id` references `questions` table
 
 ## `comments`
 | Column Name | Data type | details                          |
@@ -48,5 +48,5 @@
 | updated_at  | datetime  | not null                         |
 | created_at  | datetime  | not null                         |
 
-*`user_Id` references `user` table
-*`answer_Id` references `answer` table
+`user_Id` references `user` table
+`answer_Id` references `answer` table
