@@ -1,4 +1,4 @@
-## `/`
+## `/questions`
 ### Questions
 A logged in user may create, edit or delete a new question, adding, updating or removing it from the list of questions without causing a refresh/redirect.
 * `GET /api/questions`
