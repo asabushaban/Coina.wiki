@@ -54,7 +54,7 @@ I can view all the questions that I've posted.
 
 
 # Search
-As a logged in user, I want to be able to search for a specified task.
-* When I'm on the task(s) page:
-I can input individual words or phrases to find relevant or matching tasks.
-  * So that I can filter large groups of tasks or locate tasks that I am looking for.
+As a logged in user, I want to be able to search for a specified question.
+* When I'm on the question(s) page:
+I can input individual words or phrases to find a relevant or matching question.
+  * So that I can filter large groups of questions or locate questions that I am looking for.
