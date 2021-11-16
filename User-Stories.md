@@ -52,18 +52,68 @@ As a logged in user I want to be able to edit a single question that I have crea
 I can edit the content of the question.
   * So that I can make changes if my question has been a typo, or I would like to rephrase my question for whatever reason.
 
-## Delete a Questions
+## Delete a Question
 As a logged in user I want to be able to delete a single question that I have created.
 * When I'm on the question(s) page:
 I can delete the question.
   * So that I can make remove my question from the database for whatever reason.
 
+## View all Questions
 As a logged in user I want to be able to view all of the questions that I have created.
 * When I'm on the question(s) page:
 I can view all the questions that I've posted.
   * So that I can go back in history and see if all my questions have been answered, and learn from people's answers.
 
+# Answers
+## Create a answer
+As a logged in user, I want to be able to create an answer.
+* When I'm on the main page:
+I can write, edit and submit an answer. 
+  * So that I can get an answer a question, build rapport and share my knowledge with others.
 
+## View an answer
+As a logged in user I want to be able to view a my answer(s).
+* When I'm on the question(s) page:
+I can view the content of the answer.
+  * So that I can see if my answer has been posted, and any commentary in the comments section.
+
+## Edit a answer
+As a logged in user I want to be able to edit a single answer that I have created.
+* When I'm on the question(s) page:
+I can edit the content of the answer.
+  * So that I can make changes if my answer has been a typo, or I would like to rephrase my answer for whatever reason.
+
+## Delete a answer
+As a logged in user I want to be able to delete a single answer that I have created.
+* When I'm on the question(s) page:
+I can delete the answer.
+  * So that I can make remove my answer from the database for whatever reason.
+
+
+# Comments
+## Create a comment
+As a logged in user, I want to be able to create a comment.
+* When I'm on the main page:
+I can write, edit and submit a comment. 
+  * So that I can leave a note about what I think regarding a certain topic.
+
+## View a comment
+As a logged in user I want to be able to view a single comment that I or others have created.
+* When I'm on the comment(s) page:
+I can view the content of the comment section.
+  * So that I can see if my comment has been seen, and any discussion between other users.
+
+## Edit a comment
+As a logged in user I want to be able to edit a single comment that I have created.
+* When I'm on the comment(s) page:
+I can edit the content of the comment.
+  * So that I can make changes if my comment has been a typo, or I would like to rephrase my comment for whatever reason.
+
+## Delete a comment
+As a logged in user I want to be able to delete a single comment that I have created.
+* When I'm on the comment(s) page:
+I can delete the comment.
+  * So that I can make remove my comment from the database for whatever reason.
 
 # Search
 As a logged in user, I want to be able to search for a specified question.
