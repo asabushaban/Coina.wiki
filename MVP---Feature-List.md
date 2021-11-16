@@ -1,9 +1,8 @@
 1. New account creation, log in, log out, and guest/demo login
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
-* Logged in users are directed to the home page which displays their notes.
-* Logged out users are directed to a splash page.
-* Development of splash page.
+* Logged in users are directed to the home page which displays their questions.
+* Logged out users are directed to a log in page.
 
 2. Hosting on Heroku
 
