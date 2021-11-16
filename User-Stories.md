@@ -40,19 +40,19 @@ As a logged in user, I want to be able to create a question.
 I can write, edit and submit a question. 
   * So that I can get an answer to my question and share that knowledge with others.
 
-## Viewing Questions
+## View a Question
 As a logged in user I want to be able to view a single question that I have created.
 * When I'm on the question(s) page:
 I can view the content of the question and associated answers and comments.
   * So that I can see if my question has been answered, and any commentary in the comments section.
 
-## Editing Questions
+## Edit a Question
 As a logged in user I want to be able to edit a single question that I have created.
 * When I'm on the question(s) page:
 I can edit the content of the question.
   * So that I can make changes if my question has been a typo, or I would like to rephrase my question for whatever reason.
 
-## Deleting Questions
+## Delete a Questions
 As a logged in user I want to be able to delete a single question that I have created.
 * When I'm on the question(s) page:
 I can delete the question.
