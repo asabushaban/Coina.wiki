@@ -25,6 +25,6 @@
 * Registered users who are logged in can delete comments (delete)
 
 
-5. Search 
+6. Search 
 * Registered users who are logged in can search for questions
 
