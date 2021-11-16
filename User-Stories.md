@@ -46,6 +46,18 @@ As a logged in user I want to be able to view a single question that I have crea
 I can view the content of the question and associated answers and comments.
   * So that I can see if my question has been answered, and any commentary in the comments section.
 
+## Editing Questions
+As a logged in user I want to be able to edit a single question that I have created.
+* When I'm on the question(s) page:
+I can edit the content of the question.
+  * So that I can make changes if my question has been a typo, or I would like to rephrase my question for whatever reason.
+
+## Deleting Questions
+As a logged in user I want to be able to delete a single question that I have created.
+* When I'm on the question(s) page:
+I can delete the question.
+  * So that I can make remove my question from the database for whatever reason.
+
 As a logged in user I want to be able to view all of the questions that I have created.
 * When I'm on the question(s) page:
 I can view all the questions that I've posted.
