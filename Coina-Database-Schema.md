@@ -39,15 +39,34 @@
 
 `questions_Id` references `questions` table
 
-## `comments`
+## `follows`
 | Column Name | Data type | details                          |
 |-------------|-----------|----------------------------------|
 | id          | integer   | primary key, increment           |
-| body        | varchar   | not null                         |
+| follower_id | integer   | foreign key                      |
+| followed_id | integer   | foreign key                      |
+
+`follower_Id` references `user` table
+
+`followed_Id` references `user` table
+
+## `upvote_question`
+| Column Name | Data type | details                          |
+|-------------|-----------|----------------------------------|
+| id          | integer   | primary key, increment           |
+| user_id     | integer   | foreign key                      |
+| question_id | integer   | foreign key                      |
+
+`user_Id` references `user` table
+
+`question_Id` references `question` table
+
+## `upvote_answer`
+| Column Name | Data type | details                          |
+|-------------|-----------|----------------------------------|
+| id          | integer   | primary key, increment           |
 | user_id     | integer   | foreign key                      |
 | answer_id   | integer   | foreign key                      |
-| updated_at  | datetime  | not null                         |
-| created_at  | datetime  | not null                         |
 
 `user_Id` references `user` table
 
