@@ -18,13 +18,21 @@
 * Registered users who are logged in can see answers (read)
 * Registered users who are logged in can delete answers (delete)
 
-5. Comments
-* Registered users who are logged in can post comments (create)
-* Registered users who are logged in can edit their comments (update)
-* Registered users who are logged in can see comments (read)
-* Registered users who are logged in can delete comments (delete)
+5. Follows
+* Registered users who are logged in can follow other users (create)
+* Registered users who are logged in can see how many people they follow and how many people follow them (read)
+* Registered users who are logged in can unfollow other users (delete)
 
+6. Upvote questions
+* Registered users who are logged in can upvote questions they like (create)
+* Registered users who are logged in can see if they have or have not upvoted a question already (read)
+* Registered users who are logged in can remove upvotes on questions (delete)
 
-6. Search 
+6. Upvote answers
+* Registered users who are logged in can upvote answers they like (create)
+* Registered users who are logged in can see if they have or have not upvoted an answer already (read)
+* Registered users who are logged in can remove upvotes on answers (delete)
+
+7. Search 
 * Registered users who are logged in can search for questions
 
