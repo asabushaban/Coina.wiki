@@ -133,31 +133,3 @@ As a logged in user, I want to be able to search for a specified question.
 * When I'm on the question(s) page:
 I can input individual words or phrases to find a relevant or matching question.
   * So that I can filter large groups of questions or locate questions that I am looking for.
-
-#Coming Soon! 
-
-##Comments
-
-## Create a comment
-As a logged in user, I want to be able to create a comment.
-* When I'm on the main page:
-I can write, edit and submit a comment. 
-  * So that I can leave a note about what I think regarding a certain topic.
-
-## View a comment
-As a logged in user I want to be able to view a single comment that I or others have created.
-* When I'm on the comment(s) page:
-I can view the content of the comment section.
-  * So that I can see if my comment has been seen, and any discussion between other users.
-
-## Edit a comment
-As a logged in user I want to be able to edit a single comment that I have created.
-* When I'm on the comment(s) page:
-I can edit the content of the comment.
-  * So that I can make changes if my comment has been a typo, or I would like to rephrase my comment for whatever reason.
-
-## Delete a comment
-As a logged in user I want to be able to delete a single comment that I have created.
-* When I'm on the comment(s) page:
-I can delete the comment.
-  * So that I can make remove my comment from the database for whatever reason.
