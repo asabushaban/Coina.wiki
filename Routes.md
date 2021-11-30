@@ -1,4 +1,4 @@
-## `/questions`
+## `/question`
 ### Questions
 A logged in user may create, edit or delete a new question, adding, updating or removing it from the list of questions without causing a refresh/redirect.
 * `GET /api/question`
@@ -6,7 +6,7 @@ A logged in user may create, edit or delete a new question, adding, updating or 
 * `PUT /api/question/:id`
 * `DELETE /api/question/:id`
 
-## `/answers`
+## `/answer`
 ### Answers
 A logged in user may create, edit or delete a new question, adding, updating or removing it from the list of questions without causing a refresh/redirect.
 * `GET /api/answer`
