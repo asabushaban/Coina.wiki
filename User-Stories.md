@@ -118,7 +118,7 @@ I can upvote a questions/answers I see displayed.
 ## View upvotes
 As a logged in user I want to be able to view how many upvotes a question/answer has and if I've upvoted specific questions/answers.
 * When I'm on the question/answer(s) page:
-I can see whether or not I've upvotes a question.
+I can see whether or not I've upvoted a question.
   * So that I know if I liked the question or if other users have like it.
 
 ## Delete an upvote
