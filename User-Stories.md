@@ -89,8 +89,55 @@ As a logged in user I want to be able to delete a single answer that I have crea
 I can delete the answer.
   * So that I can make remove my answer from the database for whatever reason.
 
+# Follows
+## Create a follow
+As a logged in user, I want to be able to follow another user.
+* When I'm on the main page:
+I can follow or unfollow a user who answered a question I see displayed.
+  * So that I can see any updated and new questions from that user, and start building connections.
 
-# Comments
+## View follows
+As a logged in user I want to be able to view how many followers/follows I have, and if I am following specific users.
+* When I'm on the question/answer(s) page:
+I can see whether or not I'm following a user.
+  * So that I know if I am following a user or not.
+
+## Delete a follow
+As a logged in user I want to be able to delete a single follow that I have created.
+* When I'm on the question/answer(s) page:
+I can delete the follow.
+  * So that I can remove my follows as I see fit to filter my follows feed.
+
+# Upvotes
+## Create an upvote
+As a logged in user, I want to be able to upvote questions and answers.
+* When I'm on the any page:
+I can upvote a questions/answers I see displayed.
+  * So that I can promote questions/answers that I like and support good questions.
+
+## View upvotes
+As a logged in user I want to be able to view how many upvotes a question/answer has and if I've upvoted specific questions/answers.
+* When I'm on the question/answer(s) page:
+I can see whether or not I've upvotes a question.
+  * So that I know if I liked the question or if other users have like it.
+
+## Delete an upvote
+As a logged in user I want to be able to delete a single upvote that I have created.
+* When I'm on the question/answer(s) page:
+I can delete the upvote.
+  * So that I can remove my upvote as I see fit to in case I accidentally upvoted or changed my mind.
+
+
+# Search
+As a logged in user, I want to be able to search for a specified question.
+* When I'm on the question(s) page:
+I can input individual words or phrases to find a relevant or matching question.
+  * So that I can filter large groups of questions or locate questions that I am looking for.
+
+#Coming Soon! 
+
+##Comments
+
 ## Create a comment
 As a logged in user, I want to be able to create a comment.
 * When I'm on the main page:
@@ -114,9 +161,3 @@ As a logged in user I want to be able to delete a single comment that I have cre
 * When I'm on the comment(s) page:
 I can delete the comment.
   * So that I can make remove my comment from the database for whatever reason.
-
-# Search
-As a logged in user, I want to be able to search for a specified question.
-* When I'm on the question(s) page:
-I can input individual words or phrases to find a relevant or matching question.
-  * So that I can filter large groups of questions or locate questions that I am looking for.
